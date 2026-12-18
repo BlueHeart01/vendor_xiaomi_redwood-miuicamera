@@ -5,8 +5,6 @@
 PRODUCT_SOONG_NAMESPACES += \
     vendor/xiaomi/redwood-miuicamera/vendor
 
-<<<<<<< HEAD
-=======
 PRODUCT_COPY_FILES += \
     vendor/xiaomi/redwood-miuicamera/vendor/proprietary/vendor/etc/camera/102_SummerDay.png:$(TARGET_COPY_OUT_VENDOR)/etc/camera/102_SummerDay.png \
     vendor/xiaomi/redwood-miuicamera/vendor/proprietary/vendor/etc/camera/103_Fantasy.png:$(TARGET_COPY_OUT_VENDOR)/etc/camera/103_Fantasy.png \
@@ -40,7 +38,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/redwood-miuicamera/vendor/proprietary/vendor/etc/camera/beautyLens/filter_portraitU.png:$(TARGET_COPY_OUT_VENDOR)/etc/camera/beautyLens/filter_portraitU.png \
     vendor/xiaomi/redwood-miuicamera/vendor/proprietary/vendor/etc/camera/beautyLens/filter_portraitV.png:$(TARGET_COPY_OUT_VENDOR)/etc/camera/beautyLens/filter_portraitV.png \
     vendor/xiaomi/redwood-miuicamera/vendor/proprietary/vendor/etc/camera/beautyLens/filter_portraitY.png:$(TARGET_COPY_OUT_VENDOR)/etc/camera/beautyLens/filter_portraitY.png
->>>>>>> aa6dd9e (redwood-miuicamera: Add video filter and beauty lens assets)
 
 PRODUCT_PACKAGES += \
     libcamera_algoup_jni.xiaomi \
